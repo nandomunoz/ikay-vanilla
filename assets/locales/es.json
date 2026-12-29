@@ -36,7 +36,8 @@
     "status": {
       "protected": "Protegido",
       "exposed": "No protegido",
-      "checking": "Comprobando…"
+      "checking": "Comprobando…",
+      "waiting": "Falta tu permiso"
     },
     "more": "Más sobre: {0}"
   },
@@ -49,11 +50,15 @@
   },
   "footer": {
     "title": "Estado de tus datos",
-    "content1": "<p>Todos los datos que aparecen en esta web permanecen almacenados solamente en tu dispositivo, en ningún momento son enviados a ningún servidor externo, ¿por qué? porque no me interesan tus datos, me interesa tu concienciación.</p>",
+    "content1": "<p>Los datos que aparecen en esta web se calculan y se quedan en tu dispositivo, ¿por qué? porque no me interesan tus datos, me interesa tu concienciación. Hay dos excepciones: la ubicación y la velocidad, que se piden a otros servicios solo si lo aceptas, y las visitas, que se cuentan con Cloudflare Web Analytics, sin cookies.</p>",
     "content2": "<p>No obstante, desconozco si GitHub (el servidor donde se aloja esta web) o ipapi.co (API externa que utilizo para determinar tu ciudad, país y compañía de telefonía a partir de tu IP) generan algún tipo de almacenamiento de datos similar o ajeno al mostrado en esta web. Pero bueno, si no te preocupa compartir en facebook cada cena, momento, recuerdo o sentimiento, tampoco te preocupará la información (similar a esta) que almacenará sobre ti esa web maravillosa donde te han dicho que ves películas online de pago, pero gratis:D Permíteme un poco de ironía :)</p>",
     "thanks": "<p>Quiero dar las gracias a <a href='https://github.com/RobinLinus'>Robin Linus</a> por su inspiración, a <a href='https://github.com/nandovejer/luz'>LUZ</a> por sus tokens de diseño y sus iconos, y a <a href='https://icons.getbootstrap.com'>Bootstrap Icons</a> por las marcas de las redes</p>",
-    "license": "<p><a href='https://opensource.org/licenses/MIT'>LICENCIA MIT - https://opensource.org/licenses/MIT</a>.</p>",
+    "license": "<p><a href='https://opensource.org/licenses/MIT'>LICENCIA MIT - https://opensource.org/licenses/MIT</a>.</p><p><a href='https://nandomunoz.com/privacidad/'>Privacidad</a></p>",
     "eyebrow": "Tus datos"
+  },
+  "gate": {
+    "text": "La ubicación, la IP, la compañía y la velocidad se piden fuera. Si aceptas, tu navegador se conectará con ipapi.co, Google Maps y Wikimedia, que verán tu dirección IP y pueden guardar cookies. Solo vale para esta visita.",
+    "accept": "Aceptar y cargar estos datos"
   },
   "global": {
     "spanish": "español",
@@ -577,7 +582,7 @@
     "blocked": "Bien hecho: {0} puntos a favor de tu privacidad.",
     "count": "{0} de {1} encontrados",
     "countLabel": "{0} de {1} datos leídos",
-    "note": "Todo se calcula dentro de tu navegador. Solo tu IP viaja a ipapi.co (para la ubicación) y el mapa se carga desde Google.",
+    "note": "Todo se calcula dentro de tu navegador, menos la ubicación y la velocidad: usan ipapi.co, Google y Wikimedia, y solo si lo aceptas.",
     "private": "a tu favor",
     "intro": "Esto es lo que cualquier web puede apuntar sobre ti en unos segundos, sin pedirte permiso:",
     "outro": "Abajo te explico cada dato.",
@@ -607,7 +612,7 @@
   },
   "sections": {
     "id": "Un código construido con todo lo de abajo. Sin cookies.",
-    "location": "Deducido de tu conexión a internet, sin preguntarte.",
+    "location": "Se deduce de tu conexión a internet. Aquí te preguntamos antes; muchas webs no lo hacen.",
     "info": "Lo que tu navegador le cuenta a cada web antes de que digas hola.",
     "environment": "Tus ajustes dicen mucho de dónde y cómo vives.",
     "software": "Tus herramientas, anunciadas a cada web que visitas.",

@@ -81,6 +81,7 @@
     <link rel="modulepreload" href="assets/js/webapi/behaviour.js" />
     <link rel="modulepreload" href="assets/js/webapi/detectMotion.js" />
     <link rel="modulepreload" href="assets/js/webapi/fingerprintID.js" />
+    <link rel="modulepreload" href="assets/js/modules/gate.js" />
     <link rel="modulepreload" href="assets/js/modules/dom.js" />
     <link rel="modulepreload" href="assets/js/webapi/userAgent.js" />
     <link rel="modulepreload" href="assets/js/webapi/detectOs.js" />
@@ -351,6 +352,10 @@
           </div>
           <span class="area__count js-area-count"></span>
         </header>
+        <div class="gate js-gate">
+          <p class="gate__text" data-i18n="gate.text"></p>
+          <button type="button" class="gate__button js-gate-accept" data-i18n="gate.accept"></button>
+        </div>
         <div class="bento js-cards"></div>
       </section>
 
@@ -405,6 +410,10 @@
           </div>
           <span class="area__count js-area-count"></span>
         </header>
+        <div class="gate js-gate">
+          <p class="gate__text" data-i18n="gate.text"></p>
+          <button type="button" class="gate__button js-gate-accept" data-i18n="gate.accept"></button>
+        </div>
         <div class="bento js-cards"></div>
       </section>
 
@@ -871,5 +880,7 @@
         <span class="loadingPage__fill"></span>
       </div>
     </template>
+    <!-- Cloudflare Web Analytics: cuenta visitas sin cookies. Se explica en https://nandomunoz.com/privacidad/ -->
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "55fcee8c36a04be1a109143abdf4fd49"}'></script>
   </body>
 </html>

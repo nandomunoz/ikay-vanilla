@@ -1,0 +1,30 @@
+/*
+ * GATE: asks before the location and connection cards contact outside services.
+ */
+.gate {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--luz-space-sm) var(--luz-space-md);
+  margin-block-end: var(--luz-space-md);
+  padding: var(--luz-space-md);
+  border: 1px solid var(--luz-border-default);
+  background-color: var(--luz-surface-muted);
+}
+
+.gate__text {
+  flex: 1 1 20rem;
+  margin: 0;
+}
+
+.gate__button {
+  min-block-size: var(--luz-control-lg);
+  padding-inline: var(--luz-space-md);
+  border: 1px solid currentcolor;
+  border-radius: var(--luz-radius-full);
+  background-color: transparent;
+  color: var(--luz-brand-primary);
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}

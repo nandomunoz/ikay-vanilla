@@ -21,6 +21,7 @@ import detectNavigation from "./detectNavigation.js";
 import behaviour from "./behaviour.js";
 import detectMotion from "./detectMotion.js";
 import fingerprintID from "./fingerprintID.js";
+import gate from "../modules/gate.js";
 import { t } from "../i18n.js";
 import { noSupport, setHTML, setText, renderDetail, renderList } from "../modules/dom.js";
 
@@ -70,7 +71,9 @@ const webapi = {
   async init() {
     behaviour.init();
 
-    const location = locationAPI.init();
+    // Outside services: only after the visitor accepts
+    const accepted = gate.wait();
+    const location = accepted.then(() => locationAPI.init());
     const native = nativeObj().then((data) => {
       webapi.setNativeObj(data);
       return data;
@@ -80,7 +83,8 @@ const webapi = {
     );
 
     batteryAPI.get().then((battery) => battery && batteryAPI.set(battery));
-    speedAPI.init();
+    speedAPI.initType();
+    accepted.then(() => speedAPI.init());
     detectGPU.details().then((detail) => {
       renderDetail(document.querySelector(".js-card-gpu .js-card-detail"), detail);
     });
