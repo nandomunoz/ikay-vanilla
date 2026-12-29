@@ -37,6 +37,7 @@ const TIMEOUT = 20000;
 const STATUS = {
   pending: "main.status.checking",
   stale: "main.status.checking",
+  waiting: "main.status.waiting",
   ready: "main.status.exposed",
   blocked: "main.status.protected",
 };
@@ -168,6 +169,7 @@ const card = {
    *   ready    -> a detector filled it
    *   blocked  -> .noSupport (the browser does not share it)
    *   stale    -> still empty after TIMEOUT
+   *   waiting  -> needs the visitor's permission first (gate.js)
    * The status pill says "protected" for blocked cards and for .card--win.
    */
   track() {
@@ -185,6 +187,7 @@ const card = {
       const states = cards.map((article) => {
         let state = "ready";
         if (article.classList.contains("noSupport")) state = "blocked";
+        else if (article.classList.contains("card--waiting")) state = "waiting";
         else if (article.querySelector(".js-card-value[data-skeleton]")) state = "pending";
         else if (timedOut && !card.hasValue(article)) state = "stale";
         if (article.dataset.state !== state) {

@@ -36,7 +36,8 @@
     "status": {
       "protected": "Protected",
       "exposed": "Not protected",
-      "checking": "Checking…"
+      "checking": "Checking…",
+      "waiting": "Needs your permission"
     },
     "more": "More about: {0}"
   },
@@ -49,11 +50,15 @@
   },
   "footer": {
     "title": "The state of your data",
-    "content1": "<p>All the data shown on this website is stored on your device only, and is never sent to any external server. Why? Because I'm not interested in your data, I'm interested in your awareness.</p>",
+    "content1": "<p>The data shown on this website is worked out on your device and stays there. Why? Because I am not interested in your data, I am interested in your awareness. There are two exceptions: location and speed, which come from other services only if you accept, and visits, which are counted with Cloudflare Web Analytics, without cookies.</p>",
     "content2": "<p>That said, I don't know whether GitHub (the server hosting this website) or ipapi.co (the external API I use to work out your city, country and telecom operator from your IP) store data similar to the one shown here, or any other kind. But hey, if you don't mind sharing every dinner, moment, memory or feeling on Facebook, you probably won't mind the information (much like this) collected about you by that wonderful website where they told you that you can watch paid movies online, but for free :D Allow me a little irony :)</p>",
     "thanks": "<p>I want to thank <a href='https://github.com/RobinLinus'>Robin Linus</a> for the inspiration, <a href='https://github.com/nandovejer/luz'>LUZ</a> for its design tokens and icons, and <a href='https://icons.getbootstrap.com'>Bootstrap Icons</a> for the brand marks</p>",
-    "license": "<p><a href='https://opensource.org/licenses/MIT'>MIT LICENSE - https://opensource.org/licenses/MIT</a>.</p>",
+    "license": "<p><a href='https://opensource.org/licenses/MIT'>MIT LICENSE - https://opensource.org/licenses/MIT</a>.</p><p><a href='https://nandomunoz.com/en/privacy/'>Privacy</a></p>",
     "eyebrow": "Your data"
+  },
+  "gate": {
+    "text": "Your location, IP, provider and speed come from outside services. If you accept, your browser will connect to ipapi.co, Google Maps and Wikimedia, which will see your IP address and may keep cookies. It only applies to this visit.",
+    "accept": "Accept and load this data"
   },
   "global": {
     "spanish": "Spanish",
@@ -577,7 +582,7 @@
     "blocked": "Well done: {0} points in favour of your privacy.",
     "count": "{0} of {1} found",
     "countLabel": "{0} of {1} data points read",
-    "note": "Everything is worked out inside your browser. Only your IP goes to ipapi.co (for the location), and the map is loaded from Google.",
+    "note": "Everything is worked out inside your browser except location and speed: they use ipapi.co, Google and Wikimedia, and only if you accept.",
     "private": "in your favour",
     "intro": "This is what any website can jot down about you in a few seconds, without asking:",
     "outro": "Below, I explain every piece of data.",
@@ -607,7 +612,7 @@
   },
   "sections": {
     "id": "One code built from everything below. No cookies involved.",
-    "location": "Guessed from your internet connection, without asking you.",
+    "location": "Worked out from your internet connection. Here we ask you first; many websites do not.",
     "info": "What your browser tells every website, before you even say hello.",
     "environment": "Your settings say a lot about where and how you live.",
     "software": "Your tools, announced to every website you visit.",

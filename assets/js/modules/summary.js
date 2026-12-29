@@ -118,13 +118,13 @@ const summary = {
       const state = states[cards.indexOf(card)] ?? "ready";
       const good = state === "blocked" || card?.classList.contains("card--win");
       item.dataset.state =
-        state === "pending" || state === "stale" ? "pending" : good ? "good" : "exposed";
+        ["pending", "stale", "waiting"].includes(state) ? "pending" : good ? "good" : "exposed";
       value.textContent =
         state === "blocked"
           ? t("main.status.protected")
           : values[index]
             ? short(values[index])
-            : t("main.status.checking");
+            : t(state === "waiting" ? "main.status.waiting" : "main.status.checking");
       extra.textContent = EXTRA[type] && state !== "blocked" ? text(EXTRA[type]) : "";
     });
 

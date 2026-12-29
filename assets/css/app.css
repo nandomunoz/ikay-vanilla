@@ -26,6 +26,7 @@
 /* COMPONENTS */
 @import url("components/card.css") layer(components);
 @import url("components/battery.css") layer(components);
+@import url("components/gate.css") layer(components);
 @import url("components/caimodal.css") layer(components);
 @import url("components/nav.css") layer(components);
 @import url("components/sharetime.css") layer(components);

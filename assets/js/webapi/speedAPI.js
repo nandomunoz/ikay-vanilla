@@ -47,9 +47,12 @@ const speedAPI = {
         return "...";
     }
   },
-  async init() {
+  /** What the browser says on its own: no request */
+  initType() {
     const type = speedAPI.connectionType();
     if (type) speedAPI.showType(type);
+  },
+  async init() {
     try {
       const { speedMbps, speedKbps } = await speedAPI.measure();
       speedAPI.showSpeed(speedMbps, speedKbps);
